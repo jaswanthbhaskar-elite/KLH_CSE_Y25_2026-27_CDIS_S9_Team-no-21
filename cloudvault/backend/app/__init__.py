@@ -1,0 +1,1 @@
+"""CloudVault standalone FastAPI application."""
